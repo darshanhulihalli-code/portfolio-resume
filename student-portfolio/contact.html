@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Darshan Rajiv Hulihalli — Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand"><span class="brand-badge"><img src="images/darshan-photo.jpg" alt="Darshan Rajiv Hulihalli" /></span><span>Darshan Hulihalli</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biodata.html">Bio-Data</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="personal.html">Personal</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-controls">
+        <button type="button" class="theme-btn" aria-label="Switch theme">☀</button>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biodata.html">Bio-Data</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="personal.html">Personal</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-banner">
+        <div>
+          <span class="banner-kicker">Get In Touch</span>
+          <h1>Contact Information</h1>
+          <p>Reach out regarding academic projects, coursework collaboration, or software engineering opportunities.</p>
+        </div>
+        <div class="btn-row">
+          <a href="index.html" class="btn btn-outline-light">← Back to Home</a>
+          <a href="resume.html" class="btn btn-light">View Resume →</a>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <section class="card" aria-label="Contact Details">
+          <div class="card-icon" aria-hidden="true">🏛</div>
+          <h2>Direct &amp; College Details</h2>
+          <div class="info-row">
+            <span class="info-label">Student Name</span>
+            <span class="info-value">Darshan Rajiv Hulihalli</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Email</span>
+            <span class="info-value"><a href="mailto:darshanhulihalli@gmail.com">darshanhulihalli@gmail.com</a></span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Phone</span>
+            <span class="info-value"><a href="tel:8217855768">8217855768</a></span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">USN</span>
+            <span class="info-value">4RA24CS023</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Department</span>
+            <span class="info-value">Computer Science and Engineering</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Semester</span>
+            <span class="info-value">5th Semester (8.2 CGPA)</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">College</span>
+            <span class="info-value">Rajeev Institute of Technology</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Address</span>
+            <span class="info-value">Antaravalli, Ranebennur, Haveri &ndash; 581110</span>
+          </div>
+        </section>
+
+        <section class="card" aria-label="Contact Form">
+          <div class="card-icon" aria-hidden="true">✉️</div>
+          <h2>Send a Message</h2>
+          <p style="margin-bottom: 16px;">Client-side validated form using JavaScript &amp; jQuery (demo only — no backend email server is connected).</p>
+
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name" required />
+              <div id="err-name" class="error-msg">Please enter at least 2 characters for your name.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" required />
+              <div id="err-email" class="error-msg">Please enter a valid email address.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-control" placeholder="Enter message subject" required />
+              <div id="err-subject" class="error-msg">Please enter a subject (at least 3 characters).</div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" class="form-control" placeholder="Write your message here (minimum 10 characters)..." required></textarea>
+              <div id="err-message" class="error-msg">Please enter a message of at least 10 characters.</div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Validate &amp; Submit Message</button>
+            <div id="form-success" class="success-box" role="status" aria-live="polite"></div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>&copy; 2026 Darshan Rajiv Hulihalli &bull; Rajeev Institute of Technology</span>
+        <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+          <a href="index.html">Home</a>
+          <a href="resume.html">Resume</a>
+          <a href="education.html">Education</a>
+          <a href="projects.html">Projects</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top">↑</button>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

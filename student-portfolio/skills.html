@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills | Darshan Rajiv Hulihalli — Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand"><span class="brand-badge"><img src="images/darshan-photo.jpg" alt="Darshan Rajiv Hulihalli" /></span><span>Darshan Hulihalli</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biodata.html">Bio-Data</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html" class="active">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="personal.html">Personal</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-controls">
+        <button type="button" class="theme-btn" aria-label="Switch theme">☀</button>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biodata.html">Bio-Data</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html" class="active">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="personal.html">Personal</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-banner">
+        <div>
+          <span class="banner-kicker">Technical &amp; Soft Skills</span>
+          <h1>Skills &amp; Competencies</h1>
+          <p>Animated progress bars and filterable skill cards. Bar levels are editable placeholders you can adjust anytime in <code>skills.html</code>.</p>
+        </div>
+        <div class="btn-row">
+          <a href="index.html" class="btn btn-outline-light">← Back to Home</a>
+          <a href="projects.html" class="btn btn-light">View Projects →</a>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter skills by category">
+        <button type="button" class="filter-btn skill-filter-btn active" data-filter="all">All Skills</button>
+        <button type="button" class="filter-btn skill-filter-btn" data-filter="programming">Programming &amp; SQL</button>
+        <button type="button" class="filter-btn skill-filter-btn" data-filter="web">Web Technologies</button>
+        <button type="button" class="filter-btn skill-filter-btn" data-filter="tools">Productivity Tools</button>
+        <button type="button" class="filter-btn skill-filter-btn" data-filter="soft">Soft Skills</button>
+      </div>
+
+      <div class="grid-2">
+        <section class="card skill-card-group" data-category="programming">
+          <div class="card-icon" aria-hidden="true">⚙</div>
+          <h2>Programming &amp; Database</h2>
+          <p>Core academic programming languages and structured database querying.</p>
+
+          <div class="skill-item">
+            <div class="skill-head"><span>C Programming</span><span class="badge">Core &bull; Editable</span></div>
+            <div class="progress-track"><div class="progress-fill" data-level="80"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-head"><span>Python</span><span class="badge">Academic &bull; Editable</span></div>
+            <div class="progress-track"><div class="progress-fill" data-level="78"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-head"><span>SQL</span><span class="badge">Database &bull; Editable</span></div>
+            <div class="progress-track"><div class="progress-fill" data-level="75"></div></div>
+          </div>
+        </section>
+
+        <section class="card skill-card-group" data-category="web">
+          <div class="card-icon" aria-hidden="true">🌐</div>
+          <h2>Web Technologies</h2>
+          <p>Frontend development skills applied directly in this multi-page portfolio assignment.</p>
+
+          <div class="skill-item">
+            <div class="skill-head"><span>HTML</span><span class="badge">Markup &bull; Editable</span></div>
+            <div class="progress-track"><div class="progress-fill" data-level="88"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-head"><span>CSS</span><span class="badge">Styling &bull; Editable</span></div>
+            <div class="progress-track"><div class="progress-fill" data-level="82"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-head"><span>JavaScript</span><span class="badge">Logic &bull; Editable</span></div>
+            <div class="progress-track"><div class="progress-fill" data-level="74"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-head"><span>jQuery</span><span class="badge">DOM &amp; UI &bull; Editable</span></div>
+            <div class="progress-track"><div class="progress-fill" data-level="72"></div></div>
+          </div>
+        </section>
+
+        <section class="card skill-card-group" data-category="tools">
+          <div class="card-icon" aria-hidden="true">📊</div>
+          <h2>Productivity &amp; Office Tools</h2>
+          <p>Data organization, tabular analysis, and academic documentation tools.</p>
+
+          <div class="skill-item">
+            <div class="skill-head"><span>MS Excel</span><span class="badge">Spreadsheets &bull; Editable</span></div>
+            <div class="progress-track"><div class="progress-fill" data-level="76"></div></div>
+          </div>
+        </section>
+
+        <section class="card skill-card-group" data-category="soft">
+          <div class="card-icon" aria-hidden="true">🤝</div>
+          <h2>Soft Skills</h2>
+          <p>Interpersonal and analytical habits supporting academic projects and teamwork.</p>
+
+          <div class="skill-item">
+            <div class="skill-head"><span>Communication</span><span class="badge">Strength &bull; Editable</span></div>
+            <div class="progress-track"><div class="progress-fill" data-level="82"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-head"><span>Problem Solving</span><span class="badge">Strength &bull; Editable</span></div>
+            <div class="progress-track"><div class="progress-fill" data-level="84"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-head"><span>Teamwork</span><span class="badge">Strength &bull; Editable</span></div>
+            <div class="progress-track"><div class="progress-fill" data-level="86"></div></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>&copy; 2026 Darshan Rajiv Hulihalli &bull; Rajeev Institute of Technology</span>
+        <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+          <a href="index.html">Home</a>
+          <a href="resume.html">Resume</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top">↑</button>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

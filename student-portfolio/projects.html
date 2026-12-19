@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Darshan Rajiv Hulihalli — 3D Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand"><span class="brand-badge"><img src="images/darshan-photo.jpg" alt="Darshan Rajiv Hulihalli" /></span><span>Darshan Hulihalli</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biodata.html">Bio-Data</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="personal.html">Personal</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-controls">
+        <button type="button" class="theme-btn" aria-label="Switch theme">☀</button>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biodata.html">Bio-Data</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="personal.html">Personal</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-banner">
+        <div>
+          <span class="banner-kicker">Academic &amp; Personal Showcase</span>
+          <h1>8 Featured Projects</h1>
+          <p>Filter projects spanning AI developer tools, cryptography, space exploration, databases, and responsive web technology.</p>
+        </div>
+        <div class="btn-row">
+          <a href="index.html" class="btn btn-outline-light">← Back to Home</a>
+          <a href="achievements.html" class="btn btn-light">Achievements →</a>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects by category">
+        <button type="button" class="filter-btn proj-filter-btn active" data-filter="all">All Projects (8)</button>
+        <button type="button" class="filter-btn proj-filter-btn" data-filter="ai-security">AI &amp; Security</button>
+        <button type="button" class="filter-btn proj-filter-btn" data-filter="web">Web Apps</button>
+        <button type="button" class="filter-btn proj-filter-btn" data-filter="data-tools">Database &amp; Tools</button>
+      </div>
+
+      <div class="grid-2">
+        <article class="card project-card" data-category="ai-security"
+          data-title="AI Software Bug Explainer and Fix Verification System"
+          data-summary="An intelligent developer-assistance system that analyzes buggy source code, provides clear plain-language explanations of errors, suggests fixes, and verifies whether proposed corrections resolve the issue."
+          data-tech="Python, JavaScript, HTML, CSS, Software Testing Concepts"
+          data-features="Plain-language explanation of code errors and root causes|Structured fix suggestions to assist debugging|Verification workflow comparing before-and-after behavior|Clean interface for submitting snippets and reading analysis">
+          <span class="project-num" aria-hidden="true">01</span>
+          <div>
+            <span class="badge">AI &amp; Developer Tools</span>
+            <h2 style="margin-top: 8px;">AI Software Bug Explainer and Fix Verification System</h2>
+            <p>Helps developers diagnose software defects by generating clear bug explanations and verifying candidate fixes systematically.</p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">HTML / CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <ul class="feature-list">
+              <li>Human-readable root-cause explanation of errors</li>
+              <li>Guided bug-fix recommendation workflow</li>
+              <li>Fix verification check before accepting changes</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <button type="button" class="btn btn-primary open-detail-btn">View Details</button>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="ai-security"
+          data-title="Hybrid Cryptography using AES and RSA"
+          data-summary="A security-focused project combining symmetric AES encryption for fast message/file confidentiality with asymmetric RSA encryption to securely protect and exchange the session key."
+          data-tech="Python, Cryptography Concepts (AES &amp; RSA), C / Logic Design"
+          data-features="AES symmetric encryption for fast payload protection|RSA public/private key pair for secure session key exchange|Clear encryption and decryption demonstration flow|Addresses both speed and secure key distribution challenges">
+          <span class="project-num" aria-hidden="true">02</span>
+          <div>
+            <span class="badge">Cybersecurity</span>
+            <h2 style="margin-top: 8px;">Hybrid Cryptography using AES and RSA</h2>
+            <p>Combines AES efficiency with RSA key-exchange security to deliver balanced, reliable data encryption and decryption.</p>
+            <div class="tag-row">
+              <span class="tag">AES</span>
+              <span class="tag">RSA</span>
+              <span class="tag">Python</span>
+              <span class="tag">Security</span>
+            </div>
+            <ul class="feature-list">
+              <li>Fast AES encryption for data payloads</li>
+              <li>RSA asymmetric encryption for protecting AES keys</li>
+              <li>End-to-end encryption &amp; decryption workflow</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <button type="button" class="btn btn-primary open-detail-btn">View Details</button>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="web"
+          data-title="3D Student Portfolio &amp; Bio-Data Website"
+          data-summary="This complete, multi-page, responsive 3D Student Portfolio, Resume, and Bio-Data website built strictly with HTML5, CSS3, JavaScript, Canvas 3D, and jQuery."
+          data-tech="HTML5, CSS3, JavaScript, Canvas 3D, jQuery"
+          data-features="9 separate HTML webpages incl. formal Bio-Data|Interactive 3D starfield &amp; rotating wireframe canvas|Cosmic dark &amp; Arctic light mode toggle|A4 print resume, Bio-Data &amp; validated contact form">
+          <span class="project-num" aria-hidden="true">03</span>
+          <div>
+            <span class="badge badge-gold">Live Project &bull; Web</span>
+            <h2 style="margin-top: 8px;">3D Student Portfolio &amp; Bio-Data Website</h2>
+            <p>Complete 9-page personal resume, Bio-Data, and 3D cosmic portfolio built with pure HTML5, CSS3, JavaScript, and jQuery.</p>
+            <div class="tag-row">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">jQuery</span>
+            </div>
+            <ul class="feature-list">
+              <li>9 independent HTML pages with floating pill nav</li>
+              <li>Interactive 3D Canvas background &amp; dark/light mode</li>
+              <li>Print-ready A4 resume, Bio-Data &amp; contact form</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <a href="index.html" class="btn btn-primary">View Project</a>
+            <button type="button" class="btn btn-outline open-detail-btn">View Details</button>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="web"
+          data-title="Online Registration System"
+          data-summary="A structured web-based registration workflow enabling users to enter personal and academic details cleanly with real-time client-side validation and confirmation feedback."
+          data-tech="HTML5, CSS3, JavaScript, jQuery, SQL (Schema Design)"
+          data-features="Clean multi-field registration form layout|Client-side validation for emails, required fields, and inputs|Clear success and error feedback messaging|Designed for academic event or student course registration">
+          <span class="project-num" aria-hidden="true">04</span>
+          <div>
+            <span class="badge">Web Form System</span>
+            <h2 style="margin-top: 8px;">Online Registration System</h2>
+            <p>Streamlined online registration interface with structured form fields, client-side validation, and instant confirmation feedback.</p>
+            <div class="tag-row">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">SQL</span>
+            </div>
+            <ul class="feature-list">
+              <li>User-friendly structured registration form</li>
+              <li>Real-time client-side input validation</li>
+              <li>Instant confirmation and error alerts</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <button type="button" class="btn btn-primary open-detail-btn">View Details</button>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="data-tools"
+          data-title="Smart Library Management System"
+          data-summary="A database-driven academic library tool designed to organize book inventory, track student issue and return records, calculate due dates, and speed up catalog searches."
+          data-tech="Python, SQL, HTML5, CSS3, JavaScript"
+          data-features="Structured SQL schema for books, students, and borrowing records|Quick search and filter by title, author, or category|Issue/return tracking with overdue status indicators|Clean student-friendly catalog dashboard">
+          <span class="project-num" aria-hidden="true">05</span>
+          <div>
+            <span class="badge">Database &amp; Web</span>
+            <h2 style="margin-top: 8px;">Smart Library Management System</h2>
+            <p>Database-backed library catalog for managing book inventory, student borrowing history, and return deadlines efficiently.</p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+              <span class="tag">HTML / CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <ul class="feature-list">
+              <li>SQL-backed book &amp; student record management</li>
+              <li>Fast search and category filtering</li>
+              <li>Issue, return &amp; overdue tracking workflow</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <button type="button" class="btn btn-primary open-detail-btn">View Details</button>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="web"
+          data-title="Solar System &amp; Space Mission Explorer"
+          data-summary="An interactive astronomy &amp; space exploration showcase inspired by my passion for space — featuring planetary facts, orbit visualizations, and landmark mission timelines."
+          data-tech="HTML5, CSS3, JavaScript, Canvas Animations"
+          data-features="Interactive planet cards with orbital &amp; atmospheric stats|Smooth CSS/Canvas orbital animation preview|Timeline of notable ISRO &amp; global space missions|Responsive dark-sky UI built for curious learners">
+          <span class="project-num" aria-hidden="true">06</span>
+          <div>
+            <span class="badge badge-gold">Passion Project &bull; Space</span>
+            <h2 style="margin-top: 8px;">Solar System &amp; Space Mission Explorer</h2>
+            <p>Interactive web explorer celebrating space exploration with animated orbits, planet facts, and key mission highlights.</p>
+            <div class="tag-row">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Canvas API</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <ul class="feature-list">
+              <li>Planetary comparison &amp; orbital speed cards</li>
+              <li>ISRO &amp; global space mission timeline</li>
+              <li>Built purely with Canvas &amp; JavaScript</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <button type="button" class="btn btn-primary open-detail-btn">View Details</button>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="data-tools"
+          data-title="Student Expense &amp; Budget Analytics Dashboard"
+          data-summary="A practical budgeting tool helping college students categorize monthly expenses, compare spending limits, and export structured summary reports to spreadsheets."
+          data-tech="Python, SQL, MS Excel, HTML5, CSS3, JavaScript"
+          data-features="Category-wise tracking for hostel, books, travel &amp; food|Monthly summary totals and budget alerts|CSV / MS Excel export support for offline tracking|Clean visual breakdown bars for fast scanning">
+          <span class="project-num" aria-hidden="true">07</span>
+          <div>
+            <span class="badge">Data &amp; Productivity</span>
+            <h2 style="margin-top: 8px;">Student Expense &amp; Budget Analytics Dashboard</h2>
+            <p>Lightweight expense tracker that organizes monthly student spending into clear categories with Excel-friendly summaries.</p>
+            <div class="tag-row">
+              <span class="tag">MS Excel</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Python</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <ul class="feature-list">
+              <li>Smart category summaries &amp; budget thresholds</li>
+              <li>Monthly report export compatible with MS Excel</li>
+              <li>Clean visual breakdown of spending habits</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <button type="button" class="btn btn-primary open-detail-btn">View Details</button>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="web"
+          data-title="Attendance &amp; CGPA Calculator Suite"
+          data-summary="A fast, mobile-friendly academic utility allowing engineering students to estimate semester SGPA/CGPA and check how many classes are needed to stay above 75% attendance."
+          data-tech="C Programming (Logic), HTML5, CSS3, JavaScript, jQuery"
+          data-features="Instant SGPA &amp; cumulative CGPA calculation|Subject-wise credit weighting support|Safe-skip &amp; recovery class estimator for 75% threshold|Zero login required — works offline in any browser">
+          <span class="project-num" aria-hidden="true">08</span>
+          <div>
+            <span class="badge">Academic Utility</span>
+            <h2 style="margin-top: 8px;">Attendance &amp; CGPA Calculator Suite</h2>
+            <p>Everyday student utility to compute semester CGPA and track minimum attendance targets with instant offline feedback.</p>
+            <div class="tag-row">
+              <span class="tag">C</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">jQuery</span>
+              <span class="tag">HTML / CSS</span>
+            </div>
+            <ul class="feature-list">
+              <li>Credit-weighted SGPA / CGPA calculator</li>
+              <li>75% attendance recovery &amp; buffer tracker</li>
+              <li>Mobile-friendly offline browser utility</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <button type="button" class="btn btn-primary open-detail-btn">View Details</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <div id="project-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-box">
+      <button type="button" id="modal-close-btn" class="modal-close" aria-label="Close project details">×</button>
+      <span class="badge" style="margin-bottom: 10px;">Project Overview</span>
+      <h2 id="modal-title" style="font-size: 1.5rem; margin-bottom: 10px;">Project Title</h2>
+      <p id="modal-summary" style="color: var(--text-body); margin-bottom: 14px;"></p>
+      <h3 style="font-size: 0.96rem; color: var(--cyan); margin-bottom: 6px;">Key Features</h3>
+      <ul id="modal-features" class="feature-list" style="margin-bottom: 14px;"></ul>
+      <h3 style="font-size: 0.96rem; color: var(--cyan); margin-bottom: 4px;">Technologies Used</h3>
+      <p id="modal-tech" style="font-weight: 600; color: var(--text-main);"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>&copy; 2026 Darshan Rajiv Hulihalli &bull; Rajeev Institute of Technology</span>
+        <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+          <a href="index.html">Home</a>
+          <a href="biodata.html">Bio-Data</a>
+          <a href="skills.html">Skills</a>
+          <a href="achievements.html">Achievements</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top">↑</button>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
